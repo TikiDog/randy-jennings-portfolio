@@ -40,6 +40,7 @@ h2{font-size:clamp(30px,3.4vw,40px)}
 .wrap{max-width:1240px;margin-inline:auto}
 .sub{color:var(--soft);margin:10px 0 0;max-width:40em}
 .wall{background-color:var(--wall);background-image:radial-gradient(rgba(255,255,255,.085) 1px,transparent 1.6px);background-size:20px 20px;color:var(--wallInk)}
+[hidden]{display:none!important}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:8px;font-weight:700;font-size:16px;text-decoration:none;border:2px solid currentColor;transition:background .15s,color .15s,border-color .15s}
 .wall .btn.pri{background:#fff;color:var(--wall);border-color:#fff}
 .wall .btn.pri:hover{background:transparent;color:#fff}
@@ -172,7 +173,8 @@ dialog figcaption small{opacity:.7;display:block;font-size:15px}
       </ul>
       <div class="cta">
         <a class="btn pri" href="#work">View Portfolio</a>
-        <a class="btn sec" href="#contact">Get in Touch</a>
+        <a class="btn sec resume" href="Randy-Jennings-Resume.pdf" download hidden>Download Résumé</a>
+        <a class="btn sec touch" href="#contact">Get in Touch</a>
       </div>
     </div>
   </div>
@@ -240,13 +242,16 @@ dialog figcaption small{opacity:.7;display:block;font-size:15px}
   <div class="wrap ct">
     <div>
       <h2>Let's Work Together</h2>
-      <p>Hiring an illustrator, or need one for a book or brand? Send me a note and I'll get back to you.</p>
       <p>Prefer to talk by phone? Email me and I'll send my number.</p>
     </div>
     <div class="ways">
       <a class="way" id="mail" href="#contact">
         <span><small>Email</small><strong id="mailTxt">randylovesart [at] gmail [dot] com</strong></span>
         <button type="button" id="mailCopy" data-copy="">Copy</button>
+      </a>
+      <a class="way resume" href="Randy-Jennings-Resume.pdf" download hidden>
+        <span><small>Résumé</small><strong>Download PDF</strong></span>
+        <span aria-hidden="true">↓</span>
       </a>
       <a class="way" href="https://www.linkedin.com/in/randy-jennings-636a107/" target="_blank" rel="noopener">
         <span><small>LinkedIn</small><strong>View Profile</strong></span>
@@ -362,6 +367,13 @@ const addr = ["randylovesart", "gmail.com"].join("@");
 document.getElementById("mail").href = "mailto:" + addr;
 document.getElementById("mailTxt").textContent = addr;
 document.getElementById("mailCopy").dataset.copy = addr;
+
+/* résumé buttons appear only once Randy-Jennings-Resume.pdf is uploaded next to this page */
+fetch("Randy-Jennings-Resume.pdf", {method:"HEAD"}).then(res => {
+  if (!res.ok) return;
+  document.querySelectorAll(".resume").forEach(el => el.hidden = false);
+  document.querySelector(".cta .touch").hidden = true;
+}).catch(() => {});
 
 /* copy email */
 document.querySelectorAll("[data-copy]").forEach(b => b.addEventListener("click", async e => {

@@ -13,3 +13,8 @@ To add a piece, save a web-sized copy as `art/full/NAME.jpg` (about 2000px) and 
 ```
 
 `cat` is one of: Children's books, Characters, Technical, Logos and apparel, Painting.
+
+## Résumé
+
+Upload the résumé PDF to the top level of this repository named exactly `Randy-Jennings-Resume.pdf`.
+The Download Résumé buttons stay hidden until that file exists, then appear on their own.

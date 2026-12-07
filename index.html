@@ -64,14 +64,6 @@ nav .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-b
 .proof span{color:var(--wallSoft);font-size:15px;line-height:1.35}
 .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
 
-/* featured */
-.feat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:36px;align-items:end}
-.card{border:0;padding:0;margin:0;background:none;text-align:left;color:inherit;font:inherit;cursor:zoom-in}
-.card .ph{border-radius:10px;overflow:hidden;background:var(--paper);box-shadow:0 1px 0 var(--line),0 18px 36px -24px rgba(0,0,0,.45)}
-.card img{width:100%;height:auto;transition:transform .35s}
-.card:hover img{transform:scale(1.04)}
-.card h3{font-size:19px;margin:14px 0 0;letter-spacing:-.01em}
-.card p{margin:2px 0 0;color:var(--soft);font-size:14px}
 
 /* books */
 .books{background:var(--paper)}
@@ -143,8 +135,8 @@ dialog figcaption small{opacity:.7;display:block;font-size:15px}
 .lb.n{right:12px;top:50%}
 
 @media(max-width:1000px){.hg,.bk,.ab,.ct{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:600px){.links{gap:2px 16px}.links a{font-size:14px}.cta .btn{flex:1 1 100%}dialog figure{padding:60px 8px 8px}.lb.p,.lb.n{top:auto;bottom:16px}.shots{grid-template-columns:minmax(0,1fr)}.feat{grid-template-columns:minmax(0,1fr);gap:32px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.tile img,.piece img,.card img{transition:none}}
+@media(max-width:600px){.links{gap:2px 16px}.links a{font-size:14px}.cta .btn{flex:1 1 100%}dialog figure{padding:60px 8px 8px}.lb.p,.lb.n{top:auto;bottom:16px}.shots{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.tile img,.piece img{transition:none}}
 </style>
 </head>
 <body>
@@ -152,7 +144,6 @@ dialog figcaption small{opacity:.7;display:block;font-size:15px}
   <div class="wrap">
     <a class="mono" href="#top" aria-label="Back to Top">RJ</a>
     <ul class="links">
-      <li><a href="#featured">Featured</a></li>
       <li><a href="#books">Books</a></li>
       <li><a href="#work">Portfolio</a></li>
       <li><a href="#about">About</a></li>
@@ -165,8 +156,8 @@ dialog figcaption small{opacity:.7;display:block;font-size:15px}
   <div class="wrap hg">
     <div class="mat"><img src="art/banner.jpg" alt="Randy Jennings: Illustration and Graphic Design. Logos, children's books, T-shirts and more." width="1479" height="820"></div>
     <div>
-      <h1>Children's Book Illustrator and Character Designer</h1>
-      <p class="lede">More than forty picture books illustrated, plus mascots, logos and T-shirt art, all drawn and painted digitally in Photoshop and Illustrator and delivered ready for print.</p>
+      <h1>Illustration and Graphic Design</h1>
+      <p class="lede">Over 20 Years of Hands-on Experience</p>
       <ul class="proof">
         <li><strong>40+</strong><span>Published Children's Books</span></li>
         <li><strong>Awards</strong><span>The Golden Cricket and AmeriTales, a Mom's Choice Award Recipient</span></li>
@@ -181,14 +172,6 @@ dialog figcaption small{opacity:.7;display:block;font-size:15px}
 </header>
 
 <main>
-<section class="band" id="featured">
-  <div class="wrap">
-    <h2>Featured Work</h2>
-    <p class="sub">Two covers and a painting. Select any piece to see it full size.</p>
-    <div class="feat" id="feat"></div>
-  </div>
-</section>
-
 <section class="band books" id="books">
   <div class="wrap bk">
     <div>
@@ -286,12 +269,6 @@ const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">"
 const F = n => ({full:"art/feature/" + n + ".jpg", thumb:"art/feature/" + n + ".jpg"});
 const S = n => ({full:"art/full/" + n + ".jpg", thumb:"art/thumb/" + n + ".jpg"});
 
-/* Featured: single pieces cut from his sheets */
-const FEAT = [
-  {...F("popsi"), title:"Popsi, The Daughter of Mother Nature", note:"Book Cover"},
-  {...F("crabby-lessons"), title:"Crabby Lessons", note:"Book Cover"},
-  {...F("hornbill"), title:"Hornbill", note:"Traditional Painting"}
-];
 /* Books: a cover and photos of his printed books */
 const BOOKS = [
   {...F("what-are-parents"), title:"What Are Parents?", note:"Book Cover"},
@@ -317,7 +294,6 @@ const ART = [
   {...S("tattoos"), cat:"Logos and Apparel", title:"Tattoo and Line Art", note:"Celtic raven, koi, dragon and ornamental designs"}
 ];
 
-document.getElementById("feat").innerHTML = FEAT.map((a, i) => `<button class="card" type="button" data-set="feat" data-i="${i}"><div class="ph"><img src="${esc(a.thumb)}" alt="${esc(a.title)}" loading="lazy"></div><h3>${esc(a.title)}</h3><p>${esc(a.note)}</p></button>`).join("");
 document.getElementById("shots").innerHTML = BOOKS.map((a, i) => `<button class="tile" type="button" data-set="books" data-i="${i}" aria-label="View ${esc(a.title)}"><img src="${esc(a.thumb)}" alt="${esc(a.title)}" loading="lazy"><span class="cap">${esc(a.title)}</span></button>`).join("");
 
 /* portfolio grid + filters */
@@ -339,7 +315,7 @@ render();
 
 /* lightbox */
 const lb = document.getElementById("lb");
-const SETS = {feat:FEAT, books:BOOKS};
+const SETS = {books:BOOKS};
 let list = [], cur = 0;
 function show(i) {
   cur = (i + list.length) % list.length;

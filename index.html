@@ -4,176 +4,203 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Randy Jennings Illustration</title>
-<meta name="description" content="Randy Jennings, illustrator and character designer. Over forty published children's books; freelance work for Disney and Nelvana. Open to remote work.">
+<meta name="description" content="Randy Jennings, children's book illustrator and character designer. 40+ published books; freelance work for The Walt Disney Company and Nelvana. Open to remote roles.">
 <link rel="artifact-thumbnail" href="art/share.jpg">
-<meta property="og:title" content="Randy Jennings, Illustrator">
-<meta property="og:description" content="Illustrator and character designer. Over forty published children's books; freelance work for Disney and Nelvana.">
+<meta property="og:title" content="Randy Jennings, Illustrator and Character Designer">
+<meta property="og:description" content="40+ published children's books. Freelance work for The Walt Disney Company and Nelvana. Open to remote roles.">
 <meta property="og:image" content="https://tikidog.github.io/randy-jennings-portfolio/art/share.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-/* VOICE occasion, but hushed: a working illustrator's portfolio, the art leads
-   IDEA a picture-book shelf: his forty-plus books stand on a shelf, then the pages open
-   PICTURE a full-width bookshelf, every published book drawn as a spine, the named titles labelled
-   COLOUR white pages, cobalt cover field, tomato accent, sunflower award seals
-   TYPE Fraunces (storybook display) + Karla (clean text)
-   LAYOUT name across the top of a cobalt band, shelf beneath full width; phone: name, shelf scrolls sideways */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121318);--ink:light-dark(#17181d,#eceef4);--soft:light-dark(#5b5e69,#a7abb8);--line:light-dark(#e3e4ea,#2a2c35);--paper:light-dark(#f4f5f8,#1a1c23);--cob:light-dark(#2346b8,#1a2f78);--cobInk:#ffffff;--tom:light-dark(#e2492f,#ff6a4f);--sun:#ffc531}
+/* VOICE professional and quiet: a hiring manager should see the work and the credentials in ten seconds
+   IDEA a clean studio portfolio, where the art is the only colour on the page
+   PICTURE his own pieces: a hero mosaic of book covers and a painting, then his book photos and sheets
+   COLOUR white ground, near-black ink, grey rules; one red from his Crabby Lessons cover for small accents
+   TYPE Manrope throughout, heavy for titles, regular for text
+   LAYOUT laptop: name, title, proof and buttons left, art mosaic right; phone: name, art, proof, buttons */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#111317);--ink:light-dark(#121418,#eef0f4);--soft:light-dark(#5a606b,#a5abb6);--line:light-dark(#e5e7eb,#2a2d34);--paper:light-dark(#f5f6f8,#181a20);--acc:light-dark(#c8432b,#ff7a5c)}
 :root[data-theme=light]{color-scheme:light}
 :root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Karla,system-ui,sans-serif;overflow-x:clip}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip}
 img{max-width:100%;display:block}
 a{color:inherit}
-h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:700;line-height:1.05;letter-spacing:-.02em;margin:0;text-wrap:balance}
-h2{font-size:clamp(32px,4.4vw,48px)}
-.band{padding-block:clamp(36px,5vw,80px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{margin:0;line-height:1.08;letter-spacing:-.02em;text-wrap:balance;font-weight:800}
+h2{font-size:clamp(30px,3.6vw,42px)}
+.band{padding-block:clamp(48px,6vw,96px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
 .wrap{max-width:1240px;margin-inline:auto}
-.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid currentColor;transition:transform .15s}
-.btn:hover{transform:translateY(-2px)}
-.btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
-.btn.solid{background:#fff;color:var(--cob);border-color:#fff}
+.sub{color:var(--soft);margin:10px 0 0;max-width:40em}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:8px;font-weight:700;font-size:16px;text-decoration:none;border:2px solid var(--ink);transition:background .15s,color .15s}
+.btn.pri{background:var(--ink);color:var(--bg)}
+.btn.pri:hover{background:transparent;color:var(--ink)}
+.btn.sec:hover{background:var(--ink);color:var(--bg)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
 
 /* nav */
-nav{position:sticky;top:0;z-index:20;background:var(--cob);color:var(--cobInk)}
-nav .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 24px;padding:12px max(5vw,16px)}
-nav .mark{font:700 20px Fraunces,Georgia,serif;text-decoration:none}
-nav ul{display:flex;flex-wrap:wrap;gap:4px 22px;list-style:none;margin:0;padding:0}
-nav ul a{text-decoration:none;font-weight:500;padding:8px 0;display:inline-block}
-nav ul a:hover{text-decoration:underline;text-underline-offset:5px}
+nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 24px;padding:12px max(5vw,16px)}
+.mark{font-weight:800;font-size:19px;text-decoration:none;letter-spacing:-.01em}
+.links{display:flex;flex-wrap:wrap;align-items:center;gap:4px 26px;list-style:none;margin:0;padding:0}
+.links a{text-decoration:none;font-weight:600;font-size:15px;padding:8px 0;display:inline-block;color:var(--soft)}
+.links a:hover{color:var(--ink)}
+.links .hire{color:var(--bg);background:var(--ink);padding:9px 16px;border-radius:8px}
+.links .hire:hover{color:var(--bg);opacity:.85}
 
 /* hero */
-.hero{background:var(--cob);color:var(--cobInk);padding-bottom:0}
-.hero .top{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:24px 48px;align-items:end}
-.hero h1{font-size:clamp(52px,9vw,116px)}
-.hero .role{font:500 clamp(20px,2.2vw,26px)/1.3 Fraunces,Georgia,serif;margin:14px 0 0}
-.hero p.lede{margin:0 0 18px;font-size:18px;max-width:34em;color:#dfe5ff}
-.hero .cta{display:flex;flex-wrap:wrap;gap:12px}
-.shelfwrap{margin-top:clamp(32px,4vw,56px);overflow-x:auto;scrollbar-width:thin}
-.shelf{display:flex;align-items:flex-end;gap:3px;min-width:max-content;padding:0 2px;height:280px}
-.spine{position:relative;flex:none;border-radius:3px 3px 0 0;box-shadow:inset -5px 0 0 rgba(0,0,0,.16),inset 3px 0 0 rgba(255,255,255,.18);display:flex;justify-content:center;align-items:flex-start;padding-top:14px}
-.spine::after{content:"";position:absolute;left:0;right:0;top:9px;height:2px;background:rgba(255,255,255,.35)}
-.spine b{writing-mode:vertical-rl;transform:rotate(180deg);font:600 14px/1.1 Karla,sans-serif;color:#fff;white-space:nowrap;margin-top:12px}
-.spine.lt b{color:#1d1d22}
-.seal{position:absolute;bottom:14px;left:50%;translate:-50% 0;width:30px;height:30px;border-radius:50%;background:var(--sun);display:grid;place-items:center}
-.seal svg{width:18px;height:18px}
-.plank{height:18px;background:#13286e;border-top:4px solid #3a5fd6}
-.shelfnote{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 20px;padding:14px 0 26px;color:#dfe5ff;font-size:15px}
-.shelfnote>span{display:inline-flex;align-items:flex-start;gap:8px}
-.shelfnote i{flex:none;margin-top:5px;width:14px;height:14px;border-radius:50%;background:var(--sun);display:inline-block}
+.hero{padding-top:clamp(36px,5vw,72px)}
+.hg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:40px 64px;align-items:center}
+.hero h1{font-size:clamp(48px,6.4vw,84px)}
+.hero .role{font-size:clamp(20px,2vw,24px);font-weight:600;margin:14px 0 0;line-height:1.3}
+.hero .lede{margin:18px 0 0;color:var(--soft);max-width:30em}
+.proof{list-style:none;margin:30px 0 0;padding:22px 0 0;border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.proof strong{display:block;font-size:clamp(24px,2.6vw,32px);font-weight:800;line-height:1.1;letter-spacing:-.02em}
+.proof span{display:block;font-size:14px;color:var(--soft);margin-top:6px;line-height:1.35}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.mosaic{display:grid;grid-template-columns:minmax(0,1.87fr) minmax(0,1fr);grid-template-rows:minmax(0,1.05fr) minmax(0,1.36fr);gap:12px;aspect-ratio:1.19}
+.mosaic button:first-child{grid-row:span 2}
+.tile{position:relative;border:0;padding:0;margin:0;cursor:zoom-in;overflow:hidden;border-radius:10px;background:var(--paper)}
+.tile img{width:100%;height:100%;object-fit:cover;transition:transform .35s}
+.tile:hover img{transform:scale(1.03)}
+.tile .cap{position:absolute;left:10px;bottom:10px;background:rgba(17,19,24,.82);color:#fff;font-size:13px;font-weight:700;padding:5px 10px;border-radius:6px}
 
-/* work */
-.head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:16px 32px;margin-bottom:28px}
-.head p{margin:8px 0 0;color:var(--soft);max-width:40em}
+/* books */
+.books{background:var(--paper)}
+.bk{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:40px 56px;align-items:start}
+.titles{list-style:none;margin:24px 0 0;padding:0;border-top:1px solid var(--line)}
+.titles li{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-bottom:1px solid var(--line);font-weight:600}
+.titles em{font-style:normal}
+.award{flex:none;font-size:13px;font-weight:700;color:var(--acc)}
+.more{font-size:15px;color:var(--soft);margin-top:12px}
+.shots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.shots .tile{aspect-ratio:4/3}
+
+/* portfolio */
+.head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:20px 32px;margin-bottom:30px}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
-.chips button{font:600 15px Karla,sans-serif;min-height:44px;padding:0 18px;border-radius:999px;border:2px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}
+.chips button{font:600 15px Manrope,sans-serif;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.chips button:hover{border-color:var(--ink)}
 .chips button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,420px),1fr));gap:28px 22px}
-.piece{margin:0;cursor:zoom-in;border:0;padding:0;background:none;width:100%;text-align:left;color:inherit;font:inherit}
-.piece img{width:100%;height:auto;aspect-ratio:1650/1275;object-fit:contain;border-radius:6px;background:#fff;border:1px solid var(--line);transition:transform .25s}
-.piece:hover img{transform:scale(1.015)}
-.piece span{display:block;padding:12px 2px 0;font:700 19px/1.3 Fraunces,Georgia,serif}
-.piece small{display:block;padding:0 2px;color:var(--soft);font-size:14px}
-.empty{border:2px dashed var(--line);border-radius:4px;display:grid;place-items:center;color:var(--soft);font-size:14px;background:var(--paper)}
-.pending{padding:14px 18px;border-left:4px solid var(--tom);background:var(--paper);margin:0 0 24px;font-size:15px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,380px),1fr));gap:36px 24px}
+.piece{border:0;padding:0;margin:0;background:none;width:100%;text-align:left;color:inherit;font:inherit;cursor:zoom-in}
+.piece .frame{border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#fff}
+.piece img{width:100%;height:auto;aspect-ratio:1650/1275;object-fit:contain;transition:transform .35s}
+.piece:hover img{transform:scale(1.02)}
+.piece h3{font-size:19px;margin:14px 0 0;letter-spacing:-.01em}
+.piece p{margin:4px 0 0;color:var(--soft);font-size:15px;line-height:1.45}
+.piece .tag{display:inline-block;font-size:13px;font-weight:700;color:var(--acc);margin-top:6px}
 
 /* about */
-.about{background:var(--paper)}
-.ab{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:40px 64px;align-items:start}
-.ab .bio p{margin:0 0 1em;max-width:36em}
-.ab .bio p:first-of-type{font:500 clamp(20px,2vw,24px)/1.45 Fraunces,Georgia,serif}
-.facts{display:grid;gap:22px;margin:0}
-.facts div{border-top:2px solid var(--ink);padding-top:12px}
-.facts dt{font-weight:700;font-size:15px;color:var(--soft)}
-.facts dd{margin:4px 0 0;font:600 19px/1.35 Fraunces,Georgia,serif}
+.ab{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:40px 72px;align-items:start}
+.bio p{margin:0 0 1em;max-width:38em}
+.bio p:first-of-type{font-size:clamp(19px,1.8vw,22px);line-height:1.5;font-weight:500}
+.facts{display:grid;gap:0;margin:0;border-top:1px solid var(--line)}
+.facts div{padding:14px 0;border-bottom:1px solid var(--line)}
+.facts dt{font-size:14px;color:var(--soft);font-weight:600}
+.facts dd{margin:2px 0 0;font-weight:700;font-size:18px;line-height:1.35}
 
 /* contact */
-.contact{background:var(--tom);color:#fff}
-.ct{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:32px 64px;align-items:center}
-.ct h2{font-size:clamp(36px,5.4vw,64px)}
-.ct p{font-size:19px;margin:16px 0 0;max-width:30em}
+.contact{background:var(--ink);color:var(--bg)}
+.ct{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px 64px;align-items:center}
+.ct h2{font-size:clamp(34px,4.6vw,56px)}
+.ct p{font-size:18px;margin:14px 0 0;max-width:30em;opacity:.8}
 .ways{display:grid;gap:12px}
-.way{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:64px;padding:12px 20px;border-radius:10px;background:rgba(255,255,255,.14);text-decoration:none;color:#fff;border:2px solid rgba(255,255,255,.4)}
-.way:hover{background:rgba(255,255,255,.24)}
-.way small{display:block;font-size:14px;opacity:.85}
+.way{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:68px;padding:12px 20px;border-radius:10px;text-decoration:none;color:inherit;border:1px solid color-mix(in srgb,var(--bg) 30%,transparent)}
+.way:hover{background:color-mix(in srgb,var(--bg) 8%,transparent)}
+.way small{display:block;font-size:14px;opacity:.7}
 .way strong{font-size:18px;overflow-wrap:anywhere}
-.way button{font:700 14px Karla,sans-serif;min-height:40px;padding:0 14px;border-radius:999px;border:0;background:#fff;color:var(--tom);cursor:pointer;flex:none}
-footer{padding:22px max(5vw,16px);font-size:14px;color:var(--soft);display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;max-width:1240px;margin:auto}
+.way button{font:700 14px Manrope,sans-serif;min-height:40px;padding:0 16px;border-radius:8px;border:0;background:var(--bg);color:var(--ink);cursor:pointer;flex:none}
+footer{padding:24px max(5vw,16px);font-size:14px;color:var(--soft);display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;max-width:1240px;margin:auto}
 
 /* lightbox */
-dialog{border:0;padding:0;background:rgba(10,12,20,.94);color:#fff;width:100vw;height:100vh;max-width:none;max-height:none;margin:0}
-dialog[open]{display:grid;grid-template-rows:1fr auto}
-dialog figure{margin:0;display:grid;place-items:center;padding:56px 64px 8px;min-height:0}
-dialog img{max-height:calc(100vh - 140px);width:auto;object-fit:contain}
+dialog{border:0;padding:0;background:rgba(10,11,14,.95);color:#fff;width:100vw;height:100vh;max-width:none;max-height:none;margin:0}
+dialog[open]{display:grid;grid-template-rows:minmax(0,1fr) auto}
+dialog figure{margin:0;display:grid;place-items:center;padding:60px 72px 8px;min-height:0}
+dialog img{max-height:calc(100vh - 150px);width:auto;object-fit:contain;border-radius:4px}
 dialog figcaption{text-align:center;padding:10px 16px 22px}
-dialog figcaption small{opacity:.7;display:block}
+dialog figcaption strong{font-size:18px}
+dialog figcaption small{opacity:.7;display:block;font-size:15px}
 .lb{position:absolute;width:48px;height:48px;border-radius:50%;border:0;background:rgba(255,255,255,.14);color:#fff;font-size:22px;cursor:pointer}
 .lb:hover{background:rgba(255,255,255,.28)}
-.lb.x{top:12px;right:12px}.lb.p{left:10px;top:50%}.lb.n{right:10px;top:50%}
+.lb.x{top:12px;right:12px}
+.lb.p{left:12px;top:50%}
+.lb.n{right:12px;top:50%}
 
-@media(max-width:860px){.hero .top,.ab,.ct{grid-template-columns:minmax(0,1fr)}.shelf{height:240px}}
-@media(max-width:600px){nav ul{gap:2px 16px;font-size:15px}dialog figure{padding:56px 8px 8px}.lb.p,.lb.n{top:auto;bottom:16px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.piece img{transition:none}}
+@media(max-width:900px){.hg,.bk,.ab,.ct{grid-template-columns:minmax(0,1fr)}.hg{gap:0}.txt{display:contents}.hero h1{order:1}.role{order:2}.mosaic{order:3;margin-top:24px}.lede{order:4}.proof{order:5}.cta{order:6}}
+@media(max-width:600px){.links{gap:2px 16px}.links a{font-size:14px}.proof{grid-template-columns:minmax(0,1fr);gap:12px}.proof li{display:flex;align-items:baseline;gap:12px}.proof span{margin:0}.cta .btn{flex:1 1 100%}dialog figure{padding:60px 8px 8px}.lb.p,.lb.n{top:auto;bottom:16px}.shots{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.tile img,.piece img{transition:none}}
 </style>
 </head>
 <body>
 <nav aria-label="Main">
   <div class="wrap">
     <a class="mark" href="#top">Randy Jennings</a>
-    <ul>
-      <li><a href="#work">Work</a></li>
+    <ul class="links">
+      <li><a href="#work">Portfolio</a></li>
       <li><a href="#books">Books</a></li>
       <li><a href="#about">About</a></li>
-      <li><a href="#contact">Contact</a></li>
+      <li><a class="hire" href="#contact">Contact</a></li>
     </ul>
   </div>
 </nav>
 
 <header class="band hero" id="top">
-  <div class="wrap">
-    <div class="top">
-      <div>
-        <h1>Randy Jennings</h1>
-        <p class="role">Illustrator and character designer</p>
+  <div class="wrap hg">
+    <div class="txt">
+      <h1>Randy Jennings</h1>
+      <p class="role">Children's Book Illustrator and Character Designer</p>
+      <p class="lede">Award-winning picture books, characters, mascots, technical illustration and logo design. Open to remote roles and freelance projects.</p>
+      <ul class="proof">
+        <li><strong>40+</strong><span>Published Children's Books</span></li>
+        <li><strong>Disney</strong><span>and Nelvana Freelance Work</span></li>
+        <li><strong>Remote</strong><span>Available Now</span></li>
+      </ul>
+      <div class="cta">
+        <a class="btn pri" href="#work">View Portfolio</a>
+        <a class="btn sec" href="#contact">Contact Randy</a>
       </div>
-      <div>
-        <p class="lede">More than forty published children's books, plus freelance work for The Walt Disney Company and character development for Nelvana. Open to remote roles and freelance projects.</p>
-        <div class="cta">
-          <a class="btn solid" href="#work">See the work</a>
-          <a class="btn" href="#contact">Get in touch</a>
-        </div>
-      </div>
     </div>
-    <div class="shelfwrap" id="books" role="img" aria-label="A shelf of over forty published children's books illustrated by Randy Jennings, including The Golden Cricket and AmeriTales: Abraham Lincoln and the Forest of Little Pigeon Creek">
-      <div class="shelf" id="shelf"></div>
-      <div class="plank"></div>
-    </div>
-    <div class="shelfnote">
-      <span>Every spine is one published book he illustrated.</span>
-      <span><i></i><span>Award winners: <em>The Golden Cricket</em> and <em>AmeriTales: Abraham Lincoln and the Forest of Little Pigeon Creek</em> (Mom's Choice Awards)</span></span>
-    </div>
+    <div class="mosaic" id="mosaic"></div>
   </div>
 </header>
 
 <main>
+<section class="band books" id="books">
+  <div class="wrap bk">
+    <div>
+      <h2>Published Children's Books</h2>
+      <p class="sub">More than forty picture books in print, from bedtime stories to American history.</p>
+      <ul class="titles">
+        <li><em>The Golden Cricket</em><span class="award">Award Winner</span></li>
+        <li><em>AmeriTales: Abraham Lincoln and the Forest of Little Pigeon Creek</em><span class="award">Mom's Choice Award</span></li>
+        <li><em>Popsi, The Daughter of Mother Nature</em></li>
+        <li><em>What Are Parents?</em></li>
+        <li><em>Never Get Another Cold</em></li>
+        <li><em>Crabby Lessons</em></li>
+        <li><em>Grampa's Advice, With Love</em></li>
+      </ul>
+      <p class="more">Plus more than thirty other titles.</p>
+    </div>
+    <div class="shots" id="shots"></div>
+  </div>
+</section>
+
 <section class="band" id="work">
   <div class="wrap">
     <div class="head">
       <div>
-        <h2>Selected work</h2>
-        <p>Picture books, characters, technical illustration, logos and painting. Each sheet collects a body of work; click one to see it full size.</p>
+        <h2>Portfolio</h2>
+        <p class="sub">Each sheet collects a body of work. Select any sheet to see it full size.</p>
       </div>
-      <div class="chips" id="chips" role="group" aria-label="Filter work"></div>
+      <div class="chips" id="chips" role="group" aria-label="Filter Portfolio"></div>
     </div>
-    <div id="pending" class="pending" hidden>Artwork from the Dropbox folder goes here. These frames show the layout until the images are added.</div>
     <div class="grid" id="grid"></div>
   </div>
 </section>
 
-<section class="band about" id="about">
+<section class="band books" id="about">
   <div class="wrap ab">
     <div class="bio">
       <h2 style="margin-bottom:24px">About Randy</h2>
@@ -183,11 +210,11 @@ dialog figcaption small{opacity:.7;display:block}
       <p>He holds a degree in Illustration from San José State University, where he studied under Alice Carter, the university's 1996–97 Outstanding Professor.</p>
     </div>
     <dl class="facts">
-      <div><dt>Published books</dt><dd>40+ children's titles</dd></div>
-      <div><dt>Studios and clients</dt><dd>The Walt Disney Company, Nelvana</dd></div>
-      <div><dt>Also</dt><dd>Technical illustration, logos, apparel</dd></div>
+      <div><dt>Specialties</dt><dd>Picture Books, Character Design, Mascots</dd></div>
+      <div><dt>Also</dt><dd>Technical Illustration, Logos, Apparel</dd></div>
+      <div><dt>Clients</dt><dd>The Walt Disney Company, Nelvana</dd></div>
       <div><dt>Education</dt><dd>BA Illustration, San José State University</dd></div>
-      <div><dt>Availability</dt><dd>Remote roles and freelance</dd></div>
+      <div><dt>Availability</dt><dd>Remote Roles and Freelance</dd></div>
     </dl>
   </div>
 </section>
@@ -195,7 +222,7 @@ dialog figcaption small{opacity:.7;display:block}
 <section class="band contact" id="contact">
   <div class="wrap ct">
     <div>
-      <h2>Let's make something together</h2>
+      <h2>Let's Work Together</h2>
       <p>Randy is open to remote illustration roles, picture-book commissions and character design projects.</p>
     </div>
     <div class="ways">
@@ -213,11 +240,11 @@ dialog figcaption small{opacity:.7;display:block}
 </main>
 
 <footer>
-  <span>© <span id="yr"></span> Randy Jennings. All artwork is the property of the artist.</span>
-  <a href="#top">Back to top</a>
+  <span>© <span id="yr"></span> Randy Jennings. All artwork © Randy Jennings.</span>
+  <a href="#top">Back to Top</a>
 </footer>
 
-<dialog id="lb" aria-label="Artwork viewer">
+<dialog id="lb" aria-label="Artwork Viewer">
   <figure><img id="lbImg" alt=""></figure>
   <figcaption><strong id="lbT"></strong><small id="lbC"></small></figcaption>
   <button class="lb x" id="lbX" aria-label="Close">✕</button>
@@ -227,64 +254,50 @@ dialog figcaption small{opacity:.7;display:block}
 
 <script>
 {
-/* Artwork list: add one line per piece. src is the image file, cat must match a CATS entry. */
-const ART = [
-  {id:"childrensbooks3", cat:"Children's books", title:"Picture-book covers and spreads", note:"Popsi, What Are Parents?, Crabby Lessons, Grampa's Advice With Love and more"},
-  {id:"mascots", cat:"Characters", title:"Mascots and animal characters", note:"Brand and team mascots, from turtles to bulldogs"},
-  {id:"paintings", cat:"Painting", title:"Traditional paintings", note:"Haunted house, dungeon, hornbill and desert landscapes"},
-  {id:"technical2", cat:"Technical", title:"Technical and cutaway illustration", note:"Retail cutaway, utility substation, product and vehicle renderings"},
-  {id:"superheroes", cat:"Characters", title:"Superhero caricatures", note:"Custom hero portraits for weddings, realtors and promotions"},
-  {id:"monsters", cat:"Characters", title:"Monsters and creatures", note:"Werewolves, gorillas, ghouls and a stone golem"},
-  {id:"caricatures", cat:"Characters", title:"Caricatures and portraits", note:"Vector caricatures for brands, sports and events"},
-  {id:"cartoon", cat:"Characters", title:"Cartoons and editorial scenes", note:"Bobblehead designs, office gags and narrative scenes"},
-  {id:"technical1", cat:"Technical", title:"Infographics and diagrams", note:"Home energy, Grand Canyon geology, sales models and charts"},
-  {id:"logos1", cat:"Logos and apparel", title:"Logo design", note:"Sports, outdoor, automotive and small-business marks"},
-  {id:"logos2", cat:"Logos and apparel", title:"Logo design, continued", note:"Team crests, badges and brand marks"},
-  {id:"tshirts", cat:"Logos and apparel", title:"T-shirt graphics", note:"Apparel art for events, brands and campaigns"},
-  {id:"tattoos", cat:"Logos and apparel", title:"Tattoo and line art", note:"Celtic raven, koi, dragon and ornamental designs"},
-  {id:"childrensbooks1", cat:"Children's books", title:"Published books, shelf one", note:"The Golden Cricket, What Are Parents?, The Color Pets and more in print"},
-  {id:"childrensbooks2", cat:"Children's books", title:"Published books, shelf two", note:"Popsi, Rootie Kazoo, The Oak Tree Kids, AmeriTales and more in print"}
-];
-const CATS = ["Children's books","Characters","Technical","Logos and apparel","Painting"];
-
-const BOOKS = [
-  {t:"The Golden Cricket", award:true},
-  {t:"AmeriTales", award:true},
-  {t:"Popsi"},
-  {t:"Never Get Another Cold"},
-  {t:"What Are Parents?"},
-  {t:"Crabby Lessons"},
-  {t:"The Color Pets"},
-  {t:"Rootie Kazoo"},
-  {t:"The Oak Tree Kids"}
-];
-const TOTAL = 40;
-const COLS = ["#e2492f","#ffc531","#13a38a","#7b3fa0","#f08a24","#e8e2d4","#2b2d36","#5bb6e8","#c93a6b","#8fc43f"];
-const LIGHT = new Set(["#ffc531","#e8e2d4","#8fc43f","#5bb6e8","#f08a24"]);
 const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const F = n => ({full:"art/feature/" + n + ".jpg", thumb:"art/feature/" + n + ".jpg"});
+const S = n => ({full:"art/full/" + n + ".jpg", thumb:"art/thumb/" + n + ".jpg"});
 
-/* shelf */
-let seed = 7;
-const rnd = () => (seed = seed * 16807 % 2147483647) / 2147483647;
-const star = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#7a4a00" d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.8-6.2 3.8 1.6-7L2 9.2l7.1-.6z"/></svg>';
-const spines = [];
-for (let i = 0; i < TOTAL; i++) {
-  const b = BOOKS[i];
-  const c = COLS[Math.floor(rnd() * COLS.length)];
-  const h = b ? 92 + rnd() * 8 : 62 + rnd() * 30;
-  const w = b ? 54 : 18 + Math.round(rnd() * 14);
-  spines.push(`<div class="spine${LIGHT.has(c) ? " lt" : ""}" style="background:${c};height:${h.toFixed(1)}%;width:${w}px">${b ? `<b>${esc(b.t)}</b>` : ""}${b && b.award ? `<span class="seal">${star}</span>` : ""}</div>`);
-}
-/* named books first, then the rest of the forty */
-document.getElementById("shelf").innerHTML = spines.join("");
+/* Hero: single pieces cut from his sheets */
+const HERO = [
+  {...F("popsi"), title:"Popsi, The Daughter of Mother Nature", note:"Book Cover"},
+  {...F("crabby-lessons"), title:"Crabby Lessons", note:"Book Cover"},
+  {...F("hornbill"), title:"Hornbill", note:"Painting"}
+];
+/* Books: covers and photos of his printed books */
+const BOOKS = [
+  {...F("what-are-parents"), title:"What Are Parents?", note:"Book Cover"},
+  {...F("grampas-advice"), title:"Grampa's Advice, With Love", note:"Book Cover"},
+  {...S("childrensbooks1"), title:"Books in Print", note:"The Golden Cricket, What Are Parents?, The Color Pets and More"},
+  {...S("childrensbooks2"), title:"More Books in Print", note:"Popsi, Rootie Kazoo, The Oak Tree Kids, AmeriTales and More"}
+];
+/* Portfolio sheets */
+const CATS = ["Children's Books","Characters","Technical","Logos and Apparel","Painting"];
+const ART = [
+  {...S("childrensbooks3"), cat:"Children's Books", title:"Picture Book Covers and Spreads", note:"Popsi, What Are Parents?, Crabby Lessons, Grampa's Advice and more"},
+  {...S("mascots"), cat:"Characters", title:"Mascots and Animal Characters", note:"Brand and team mascots, from turtles to bulldogs"},
+  {...S("paintings"), cat:"Painting", title:"Traditional Paintings", note:"Haunted house, dungeon, hornbill and desert landscapes"},
+  {...S("technical2"), cat:"Technical", title:"Technical and Cutaway Illustration", note:"Retail cutaway, utility substation, product and vehicle renderings"},
+  {...S("superheroes"), cat:"Characters", title:"Superhero Caricatures", note:"Custom hero portraits for weddings, realtors and promotions"},
+  {...S("monsters"), cat:"Characters", title:"Monsters and Creatures", note:"Werewolves, gorillas, ghouls and a stone golem"},
+  {...S("caricatures"), cat:"Characters", title:"Caricatures and Portraits", note:"Vector caricatures for brands, sports and events"},
+  {...S("cartoon"), cat:"Characters", title:"Cartoons and Editorial Scenes", note:"Bobblehead designs, office gags and narrative scenes"},
+  {...S("technical1"), cat:"Technical", title:"Infographics and Diagrams", note:"Home energy, Grand Canyon geology, sales models and charts"},
+  {...S("logos1"), cat:"Logos and Apparel", title:"Logo Design", note:"Sports, outdoor, automotive and small-business marks"},
+  {...S("logos2"), cat:"Logos and Apparel", title:"Logo Design, Continued", note:"Team crests, badges and brand marks"},
+  {...S("tshirts"), cat:"Logos and Apparel", title:"T-Shirt Graphics", note:"Apparel art for events, brands and campaigns"},
+  {...S("tattoos"), cat:"Logos and Apparel", title:"Tattoo and Line Art", note:"Celtic raven, koi, dragon and ornamental designs"}
+];
 
-/* gallery */
+const tile = (a, set, i, cap) => `<button class="tile" type="button" data-set="${set}" data-i="${i}" aria-label="View ${esc(a.title)}"><img src="${esc(a.thumb)}" alt="${esc(a.title)}"${set === "hero" ? "" : ' loading="lazy"'}>${cap ? `<span class="cap">${esc(a.title)}</span>` : ""}</button>`;
+document.getElementById("mosaic").innerHTML = HERO.map((a, i) => tile(a, "hero", i, false)).join("");
+document.getElementById("shots").innerHTML = BOOKS.map((a, i) => tile(a, "books", i, true)).join("");
+
+/* portfolio grid + filters */
 const grid = document.getElementById("grid");
 const chips = document.getElementById("chips");
-let filter = "All";
-let shown = [];
-const cats = ["All", ...CATS.filter(c => ART.some(a => a.cat === c))];
-chips.innerHTML = ART.length ? cats.map(c => `<button type="button" aria-pressed="${c === filter}" data-c="${esc(c)}">${esc(c)}</button>`).join("") : "";
+let filter = "All", shown = ART;
+chips.innerHTML = ["All", ...CATS].map(c => `<button type="button" aria-pressed="${c === filter}" data-c="${esc(c)}">${esc(c)}</button>`).join("");
 chips.addEventListener("click", e => {
   const b = e.target.closest("button"); if (!b) return;
   filter = b.dataset.c;
@@ -292,31 +305,25 @@ chips.addEventListener("click", e => {
   render();
 });
 function render() {
-  if (!ART.length) {
-    document.getElementById("pending").hidden = false;
-    const hs = [360, 260, 300, 240, 340, 280];
-    grid.innerHTML = hs.map(h => `<div class="empty" style="height:${h}px">Artwork</div>`).join("");
-    return;
-  }
   shown = ART.filter(a => filter === "All" || a.cat === filter);
-  grid.innerHTML = shown.map((a, i) => `<button class="piece" type="button" data-i="${i}"><img src="art/thumb/${esc(a.id)}.jpg" alt="${esc(a.title)}" width="900" height="695" loading="lazy"><span>${esc(a.title)}</span><small>${esc(a.note || a.cat)}</small></button>`).join("");
+  grid.innerHTML = shown.map((a, i) => `<button class="piece" type="button" data-set="grid" data-i="${i}"><div class="frame"><img src="${esc(a.thumb)}" alt="${esc(a.title)}" width="900" height="695" loading="lazy"></div><h3>${esc(a.title)}</h3><p>${esc(a.note)}</p><span class="tag">${esc(a.cat)}</span></button>`).join("");
 }
 render();
 
 /* lightbox */
 const lb = document.getElementById("lb");
-let cur = 0;
+let list = [], cur = 0;
 function show(i) {
-  cur = (i + shown.length) % shown.length;
-  const a = shown[cur];
-  const im = document.getElementById("lbImg");
-  im.src = "art/full/" + a.id + ".jpg"; im.alt = a.title;
+  cur = (i + list.length) % list.length;
+  const a = list[cur], im = document.getElementById("lbImg");
+  im.src = a.full; im.alt = a.title;
   document.getElementById("lbT").textContent = a.title;
-  document.getElementById("lbC").textContent = a.note || a.cat;
+  document.getElementById("lbC").textContent = a.note;
 }
-grid.addEventListener("click", e => {
-  const p = e.target.closest(".piece"); if (!p) return;
-  show(+p.dataset.i);
+document.addEventListener("click", e => {
+  const b = e.target.closest("[data-set]"); if (!b) return;
+  list = b.dataset.set === "hero" ? HERO : b.dataset.set === "books" ? BOOKS : shown;
+  show(+b.dataset.i);
   if (lb.showModal) lb.showModal(); else lb.setAttribute("open", "");
 });
 document.getElementById("lbX").onclick = () => lb.close();
@@ -333,7 +340,7 @@ document.addEventListener("keydown", e => {
 document.querySelectorAll("[data-copy]").forEach(b => b.addEventListener("click", async e => {
   e.preventDefault(); e.stopPropagation();
   try { await navigator.clipboard.writeText(b.dataset.copy); b.textContent = "Copied"; }
-  catch { b.textContent = "Select to copy"; }
+  catch { b.textContent = "Select to Copy"; }
   setTimeout(() => b.textContent = "Copy", 2000);
 }));
 

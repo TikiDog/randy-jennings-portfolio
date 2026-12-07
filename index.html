@@ -6,6 +6,11 @@
 <title>Randy Jennings | Illustrator and Graphic Designer</title>
 <meta name="description" content="Randy Jennings, Sacramento-area illustrator and graphic designer: children's book illustration, character design, mascots, logo design, T-shirt design and technical illustration. Open to freelance, remote, hybrid and in-office roles.">
 <link rel="artifact-thumbnail" href="art/share.jpg">
+<meta name="theme-color" content="#1b2433">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
 <meta property="og:title" content="Randy Jennings | Illustrator and Graphic Designer">
 <meta property="og:description" content="More than forty published children's books, plus character design, technical illustration, logos and apparel. Based in the Sacramento area.">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Randy Jennings","jobTitle":"Illustrator and Graphic Designer","address":{"@type":"PostalAddress","addressLocality":"Sacramento","addressRegion":"CA","addressCountry":"US"},"alumniOf":"San José State University","sameAs":["https://www.linkedin.com/in/randy-jennings-636a107/"],"knowsAbout":["Children's Book Illustration","Character Design","Character Development","Concept Art","Visual Storytelling","Educational Illustration","Technical Illustration","Digital Illustration","Digital Painting","Vector Illustration","Traditional Media","Mascot Design","Caricature","Cartooning","Logo Design","Brand Identity","Book Cover Design","Infographic Design","T-Shirt Design","Print Production","Adobe Photoshop","Adobe Illustrator"]}</script>
@@ -21,12 +26,12 @@
    COLOUR slate wall #1b2433 with a faint dot grid; white mats; near-black ink; one red from his Crabby Lessons cover
    TYPE Manrope throughout: 800 for titles, 400 to 600 for text
    LAYOUT laptop: banner card left, role and credentials right on the dark wall; phone: banner, then text, then buttons */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#111419);--ink:light-dark(#121418,#eef0f4);--soft:light-dark(#5a606b,#a5abb6);--line:light-dark(#e4e6ea,#2a2e36);--paper:light-dark(#f4f5f7,#171b22);--acc:light-dark(#c8432b,#ff7a5c);--wall:#1b2433;--wallInk:#f3f5f9;--wallSoft:#aeb8c8}
-:root[data-theme=light]{color-scheme:light}
-:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:light;--bg:#ffffff;--ink:#121418;--soft:#5a606b;--line:#e4e6ea;--paper:#f4f5f7;--acc:#c8432b;--wall:#1b2433;--wallInk:#f3f5f9;--wallSoft:#aeb8c8}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#111419;--ink:#eef0f4;--soft:#a5abb6;--line:#2a2e36;--paper:#171b22;--acc:#ff7a5c}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#111419;--ink:#eef0f4;--soft:#a5abb6;--line:#2a2e36;--paper:#171b22;--acc:#ff7a5c}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip}
+body{margin:0;-webkit-text-size-adjust:100%;text-size-adjust:100%;-webkit-tap-highlight-color:transparent;background:var(--bg);color:var(--ink);font:17px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip}
 img{max-width:100%;display:block}
 a{color:inherit}
 h1,h2,h3{margin:0;line-height:1.1;letter-spacing:-.02em;text-wrap:balance;font-weight:800}
@@ -43,7 +48,7 @@ h2{font-size:clamp(30px,3.4vw,40px)}
 a:focus-visible,button:focus-visible{outline:3px solid #ffb547;outline-offset:3px}
 
 /* nav */
-nav{position:sticky;top:0;z-index:20;background:rgba(27,36,51,.94);backdrop-filter:blur(8px);color:#fff;border-bottom:1px solid rgba(255,255,255,.08)}
+nav{position:sticky;top:0;z-index:20;background:rgba(27,36,51,.94);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);color:#fff;border-bottom:1px solid rgba(255,255,255,.08)}
 nav .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 24px;padding:10px max(5vw,16px)}
 .mono{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;border:2px solid #fff;font-weight:800;font-size:14px;letter-spacing:.02em;text-decoration:none}
 .links{display:flex;flex-wrap:wrap;align-items:center;gap:4px 28px;list-style:none;margin:0;padding:0}
@@ -76,7 +81,7 @@ nav .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-b
 .shots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
 .tile{position:relative;border:0;padding:0;margin:0;cursor:zoom-in;overflow:hidden;border-radius:10px;background:var(--bg);aspect-ratio:4/3}
 .tile img{width:100%;height:100%;object-fit:cover;transition:transform .35s}
-.tile:hover img{transform:scale(1.03)}
+@media(hover:hover){.tile:hover img{transform:scale(1.03)}}
 .tile .cap{position:absolute;left:10px;bottom:10px;background:rgba(17,19,24,.84);color:#fff;font-size:13px;font-weight:700;padding:5px 10px;border-radius:6px}
 
 /* portfolio */
@@ -89,7 +94,7 @@ nav .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-b
 .piece{border:0;padding:0;margin:0;background:none;width:100%;text-align:left;color:inherit;font:inherit;cursor:zoom-in}
 .piece .frame{border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#fff;padding:10px}
 .piece img{width:100%;height:auto;aspect-ratio:1650/1275;object-fit:contain;transition:transform .35s}
-.piece:hover img{transform:scale(1.02)}
+@media(hover:hover){.piece:hover img{transform:scale(1.02)}}
 .piece h3{font-size:19px;margin:14px 0 0;letter-spacing:-.01em}
 .piece p{margin:4px 0 0;color:var(--soft);font-size:15px;line-height:1.45}
 .piece .tag{display:inline-block;font-size:13px;font-weight:700;color:var(--acc);margin-top:6px}
@@ -122,11 +127,12 @@ footer{background:var(--wall);color:var(--wallSoft);border-top:1px solid rgba(25
 footer .wrap{padding:22px max(5vw,16px);font-size:14px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
 
 /* lightbox */
-dialog{border:0;padding:0;background:rgba(10,12,16,.95);color:#fff;width:100vw;height:100vh;max-width:none;max-height:none;margin:0}
+dialog::backdrop{background:#0b0d11}
+dialog{border:0;padding:0;background:#0b0d11;color:#fff;width:100vw;height:100vh;height:100dvh;max-width:none;max-height:none;margin:0}
 dialog[open]{display:grid;grid-template-rows:minmax(0,1fr) auto}
 dialog figure{margin:0;display:grid;place-items:center;padding:60px 72px 8px;min-height:0}
-dialog img{max-height:calc(100vh - 150px);width:auto;object-fit:contain;border-radius:4px}
-dialog figcaption{text-align:center;padding:10px 16px 22px}
+dialog img{max-height:calc(100vh - 150px);max-height:calc(100dvh - 150px);width:auto;object-fit:contain;border-radius:4px}
+dialog figcaption{text-align:center;padding:10px 16px 22px;line-height:1.4}
 dialog figcaption strong{font-size:18px}
 dialog figcaption small{opacity:.7;display:block;font-size:15px}
 .lb{position:absolute;width:48px;height:48px;border-radius:50%;border:0;background:rgba(255,255,255,.14);color:#fff;font-size:22px;cursor:pointer}
@@ -136,7 +142,7 @@ dialog figcaption small{opacity:.7;display:block;font-size:15px}
 .lb.n{right:12px;top:50%}
 
 @media(max-width:1000px){.hg,.bk,.ab,.ct{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:600px){.links{gap:2px 16px}.links a{font-size:14px}.cta .btn{flex:1 1 100%}dialog figure{padding:60px 8px 8px}.lb.p,.lb.n{top:auto;bottom:16px}.shots{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.links{gap:2px 16px}.links a{font-size:14px}.cta .btn{flex:1 1 100%}dialog figure{padding:60px 8px 8px}.lb.p,.lb.n{top:auto;bottom:18px}dialog figcaption{padding:10px 68px 26px}.shots{grid-template-columns:minmax(0,1fr)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.tile img,.piece img{transition:none}}
 </style>
 </head>
@@ -337,6 +343,14 @@ document.getElementById("lbX").onclick = () => lb.close();
 document.getElementById("lbP").onclick = () => show(cur - 1);
 document.getElementById("lbN").onclick = () => show(cur + 1);
 lb.addEventListener("click", e => { if (e.target === lb || e.target.tagName === "FIGURE") lb.close(); });
+let sx = null, sy = 0;
+lb.addEventListener("touchstart", e => { sx = e.touches[0].clientX; sy = e.touches[0].clientY; }, {passive:true});
+lb.addEventListener("touchend", e => {
+  if (sx === null) return;
+  const dx = e.changedTouches[0].clientX - sx, dy = e.changedTouches[0].clientY - sy;
+  sx = null;
+  if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy)) show(cur + (dx < 0 ? 1 : -1));
+}, {passive:true});
 document.addEventListener("keydown", e => {
   if (!lb.open) return;
   if (e.key === "ArrowLeft") show(cur - 1);

@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Randy Jennings Illustration</title>
+<meta name="description" content="Randy Jennings, illustrator and character designer. Over forty published children's books; freelance work for Disney and Nelvana. Open to remote work.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion, but hushed: a working illustrator's portfolio, the art leads
+   IDEA a picture-book shelf: his forty-plus books stand on a shelf, then the pages open
+   PICTURE a full-width bookshelf, every published book drawn as a spine, the named titles labelled
+   COLOUR white pages, cobalt cover field, tomato accent, sunflower award seals
+   TYPE Fraunces (storybook display) + Karla (clean text)
+   LAYOUT name across the top of a cobalt band, shelf beneath full width; phone: name, shelf scrolls sideways */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121318);--ink:light-dark(#17181d,#eceef4);--soft:light-dark(#5b5e69,#a7abb8);--line:light-dark(#e3e4ea,#2a2c35);--paper:light-dark(#f4f5f8,#1a1c23);--cob:light-dark(#2346b8,#1a2f78);--cobInk:#ffffff;--tom:light-dark(#e2492f,#ff6a4f);--sun:#ffc531}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Karla,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:700;line-height:1.05;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,4.4vw,48px)}
+.band{padding-block:clamp(36px,5vw,80px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin-inline:auto}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid currentColor;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.btn.solid{background:#fff;color:var(--cob);border-color:#fff}
+
+/* nav */
+nav{position:sticky;top:0;z-index:20;background:var(--cob);color:var(--cobInk)}
+nav .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 24px;padding:12px max(5vw,16px)}
+nav .mark{font:700 20px Fraunces,Georgia,serif;text-decoration:none}
+nav ul{display:flex;flex-wrap:wrap;gap:4px 22px;list-style:none;margin:0;padding:0}
+nav ul a{text-decoration:none;font-weight:500;padding:8px 0;display:inline-block}
+nav ul a:hover{text-decoration:underline;text-underline-offset:5px}
+
+/* hero */
+.hero{background:var(--cob);color:var(--cobInk);padding-bottom:0}
+.hero .top{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:24px 48px;align-items:end}
+.hero h1{font-size:clamp(52px,9vw,116px)}
+.hero .role{font:500 clamp(20px,2.2vw,26px)/1.3 Fraunces,Georgia,serif;margin:14px 0 0}
+.hero p.lede{margin:0 0 18px;font-size:18px;max-width:34em;color:#dfe5ff}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px}
+.shelfwrap{margin-top:clamp(32px,4vw,56px);overflow-x:auto;scrollbar-width:thin}
+.shelf{display:flex;align-items:flex-end;gap:3px;min-width:max-content;padding:0 2px;height:280px}
+.spine{position:relative;flex:none;border-radius:3px 3px 0 0;box-shadow:inset -5px 0 0 rgba(0,0,0,.16),inset 3px 0 0 rgba(255,255,255,.18);display:flex;justify-content:center;align-items:flex-start;padding-top:14px}
+.spine::after{content:"";position:absolute;left:0;right:0;top:9px;height:2px;background:rgba(255,255,255,.35)}
+.spine b{writing-mode:vertical-rl;transform:rotate(180deg);font:600 14px/1.1 Karla,sans-serif;color:#fff;white-space:nowrap;margin-top:12px}
+.spine.lt b{color:#1d1d22}
+.seal{position:absolute;bottom:14px;left:50%;translate:-50% 0;width:30px;height:30px;border-radius:50%;background:var(--sun);display:grid;place-items:center}
+.seal svg{width:18px;height:18px}
+.plank{height:18px;background:#13286e;border-top:4px solid #3a5fd6}
+.shelfnote{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 20px;padding:14px 0 26px;color:#dfe5ff;font-size:15px}
+.shelfnote>span{display:inline-flex;align-items:center;gap:8px}
+.shelfnote i{width:14px;height:14px;border-radius:50%;background:var(--sun);display:inline-block}
+
+/* work */
+.head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:16px 32px;margin-bottom:28px}
+.head p{margin:8px 0 0;color:var(--soft);max-width:40em}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{font:600 15px Karla,sans-serif;min-height:44px;padding:0 18px;border-radius:999px;border:2px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.grid{columns:3 280px;column-gap:18px}
+.piece{break-inside:avoid;margin:0 0 18px;cursor:zoom-in;border:0;padding:0;background:none;width:100%;text-align:left;color:inherit;font:inherit}
+.piece img{width:100%;border-radius:4px;background:var(--paper);transition:transform .25s}
+.piece:hover img{transform:scale(1.015)}
+.piece span{display:block;padding:8px 2px 0;font-weight:700}
+.piece small{display:block;padding:0 2px;color:var(--soft);font-size:14px}
+.empty{break-inside:avoid;margin:0 0 18px;border:2px dashed var(--line);border-radius:4px;display:grid;place-items:center;color:var(--soft);font-size:14px;background:var(--paper)}
+.pending{padding:14px 18px;border-left:4px solid var(--tom);background:var(--paper);margin:0 0 24px;font-size:15px}
+
+/* about */
+.about{background:var(--paper)}
+.ab{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:40px 64px;align-items:start}
+.ab .bio p{margin:0 0 1em;max-width:36em}
+.ab .bio p:first-of-type{font:500 clamp(20px,2vw,24px)/1.45 Fraunces,Georgia,serif}
+.facts{display:grid;gap:22px;margin:0}
+.facts div{border-top:2px solid var(--ink);padding-top:12px}
+.facts dt{font-weight:700;font-size:15px;color:var(--soft)}
+.facts dd{margin:4px 0 0;font:600 19px/1.35 Fraunces,Georgia,serif}
+
+/* contact */
+.contact{background:var(--tom);color:#fff}
+.ct{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:32px 64px;align-items:center}
+.ct h2{font-size:clamp(36px,5.4vw,64px)}
+.ct p{font-size:19px;margin:16px 0 0;max-width:30em}
+.ways{display:grid;gap:12px}
+.way{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:64px;padding:12px 20px;border-radius:10px;background:rgba(255,255,255,.14);text-decoration:none;color:#fff;border:2px solid rgba(255,255,255,.4)}
+.way:hover{background:rgba(255,255,255,.24)}
+.way small{display:block;font-size:14px;opacity:.85}
+.way strong{font-size:18px;overflow-wrap:anywhere}
+.way button{font:700 14px Karla,sans-serif;min-height:40px;padding:0 14px;border-radius:999px;border:0;background:#fff;color:var(--tom);cursor:pointer;flex:none}
+footer{padding:22px max(5vw,16px);font-size:14px;color:var(--soft);display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;max-width:1240px;margin:auto}
+
+/* lightbox */
+dialog{border:0;padding:0;background:rgba(10,12,20,.94);color:#fff;width:100vw;height:100vh;max-width:none;max-height:none;margin:0}
+dialog[open]{display:grid;grid-template-rows:1fr auto}
+dialog figure{margin:0;display:grid;place-items:center;padding:56px 64px 8px;min-height:0}
+dialog img{max-height:calc(100vh - 140px);width:auto;object-fit:contain}
+dialog figcaption{text-align:center;padding:10px 16px 22px}
+dialog figcaption small{opacity:.7;display:block}
+.lb{position:absolute;width:48px;height:48px;border-radius:50%;border:0;background:rgba(255,255,255,.14);color:#fff;font-size:22px;cursor:pointer}
+.lb:hover{background:rgba(255,255,255,.28)}
+.lb.x{top:12px;right:12px}.lb.p{left:10px;top:50%}.lb.n{right:10px;top:50%}
+
+@media(max-width:860px){.hero .top,.ab,.ct{grid-template-columns:minmax(0,1fr)}.shelf{height:240px}}
+@media(max-width:600px){nav ul{gap:2px 16px;font-size:15px}dialog figure{padding:56px 8px 8px}.lb.p,.lb.n{top:auto;bottom:16px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.piece img{transition:none}}
+</style>
+</head>
+<body>
+<nav aria-label="Main">
+  <div class="wrap">
+    <a class="mark" href="#top">Randy Jennings</a>
+    <ul>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#books">Books</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="band hero" id="top">
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <h1>Randy Jennings</h1>
+        <p class="role">Illustrator and character designer</p>
+      </div>
+      <div>
+        <p class="lede">More than forty published children's books, plus freelance work for The Walt Disney Company and character development for Nelvana. Open to remote roles and freelance projects.</p>
+        <div class="cta">
+          <a class="btn solid" href="#work">See the work</a>
+          <a class="btn" href="#contact">Get in touch</a>
+        </div>
+      </div>
+    </div>
+    <div class="shelfwrap" id="books" role="img" aria-label="A shelf of over forty published children's books illustrated by Randy Jennings, including The Golden Cricket and AmeriTales: Abraham Lincoln and the Forest of Little Pigeon Creek">
+      <div class="shelf" id="shelf"></div>
+      <div class="plank"></div>
+    </div>
+    <div class="shelfnote">
+      <span>Every spine is one published book he illustrated.</span>
+      <span><i></i><span>Award winners: <em>The Golden Cricket</em> and <em>AmeriTales: Abraham Lincoln and the Forest of Little Pigeon Creek</em> (Mom's Choice Awards)</span></span>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="band" id="work">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <h2>Selected work</h2>
+        <p>Picture books, character development and commercial illustration. Click any piece to see it full size.</p>
+      </div>
+      <div class="chips" id="chips" role="group" aria-label="Filter work"></div>
+    </div>
+    <div id="pending" class="pending" hidden>Artwork from the Dropbox folder goes here. These frames show the layout until the images are added.</div>
+    <div class="grid" id="grid"></div>
+  </div>
+</section>
+
+<section class="band about" id="about">
+  <div class="wrap ab">
+    <div class="bio">
+      <h2 style="margin-bottom:24px">About Randy</h2>
+      <p>Randy Jennings is an illustrator and character designer whose work fills more than forty published children's books.</p>
+      <p>His titles include the award-winning <em>The Golden Cricket</em>, <em>Popsi, The Daughter of Mother Nature</em>, <em>Never Get Another Cold</em> and <em>What Are Parents?</em> His recent book, <em>AmeriTales: Abraham Lincoln and the Forest of Little Pigeon Creek</em>, received a Mom's Choice Award.</p>
+      <p>Beyond publishing, Randy has done freelance work for The Walt Disney Company and character development for the award-winning animation studio Nelvana. His range also covers technical illustration, logo design and apparel graphics.</p>
+      <p>He holds a degree in Illustration from San José State University, where he studied under Alice Carter, the university's 1996–97 Outstanding Professor.</p>
+    </div>
+    <dl class="facts">
+      <div><dt>Published books</dt><dd>40+ children's titles</dd></div>
+      <div><dt>Studios and clients</dt><dd>The Walt Disney Company, Nelvana</dd></div>
+      <div><dt>Also</dt><dd>Technical illustration, logos, apparel</dd></div>
+      <div><dt>Education</dt><dd>BA Illustration, San José State University</dd></div>
+      <div><dt>Availability</dt><dd>Remote roles and freelance</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="band contact" id="contact">
+  <div class="wrap ct">
+    <div>
+      <h2>Let's make something together</h2>
+      <p>Randy is open to remote illustration roles, picture-book commissions and character design projects.</p>
+    </div>
+    <div class="ways">
+      <a class="way" href="mailto:schwarrandy@gmail.com">
+        <span><small>Email</small><strong>schwarrandy@gmail.com</strong></span>
+        <button type="button" data-copy="schwarrandy@gmail.com">Copy</button>
+      </a>
+      <a class="way" href="https://www.linkedin.com/in/randy-jennings-636a107/" target="_blank" rel="noopener">
+        <span><small>LinkedIn</small><strong>Randy Jennings</strong></span>
+        <span aria-hidden="true">↗</span>
+      </a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <span>© <span id="yr"></span> Randy Jennings. All artwork is the property of the artist.</span>
+  <a href="#top">Back to top</a>
+</footer>
+
+<dialog id="lb" aria-label="Artwork viewer">
+  <figure><img id="lbImg" alt=""></figure>
+  <figcaption><strong id="lbT"></strong><small id="lbC"></small></figcaption>
+  <button class="lb x" id="lbX" aria-label="Close">✕</button>
+  <button class="lb p" id="lbP" aria-label="Previous">‹</button>
+  <button class="lb n" id="lbN" aria-label="Next">›</button>
+</dialog>
+
+<script>
+{
+/* Artwork list: add one line per piece. src is the image file, cat must match a CATS entry. */
+const ART = [
+  // {src:"art/golden-cricket-01.jpg", title:"The Golden Cricket", cat:"Picture books", note:"Interior spread"},
+];
+const CATS = ["Picture books","Character design","Commercial"];
+
+const BOOKS = [
+  {t:"The Golden Cricket", award:true},
+  {t:"AmeriTales", award:true},
+  {t:"Popsi"},
+  {t:"Never Get Another Cold"},
+  {t:"What Are Parents?"}
+];
+const TOTAL = 40;
+const COLS = ["#e2492f","#ffc531","#13a38a","#7b3fa0","#f08a24","#e8e2d4","#2b2d36","#5bb6e8","#c93a6b","#8fc43f"];
+const LIGHT = new Set(["#ffc531","#e8e2d4","#8fc43f","#5bb6e8","#f08a24"]);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+/* shelf */
+let seed = 7;
+const rnd = () => (seed = seed * 16807 % 2147483647) / 2147483647;
+const star = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#7a4a00" d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.8-6.2 3.8 1.6-7L2 9.2l7.1-.6z"/></svg>';
+const spines = [];
+for (let i = 0; i < TOTAL; i++) {
+  const b = BOOKS[i];
+  const c = COLS[Math.floor(rnd() * COLS.length)];
+  const h = b ? 92 + rnd() * 8 : 62 + rnd() * 30;
+  const w = b ? 54 : 18 + Math.round(rnd() * 14);
+  spines.push(`<div class="spine${LIGHT.has(c) ? " lt" : ""}" style="background:${c};height:${h.toFixed(1)}%;width:${w}px">${b ? `<b>${esc(b.t)}</b>` : ""}${b && b.award ? `<span class="seal">${star}</span>` : ""}</div>`);
+}
+/* named books first, then the rest of the forty */
+document.getElementById("shelf").innerHTML = spines.join("");
+
+/* gallery */
+const grid = document.getElementById("grid");
+const chips = document.getElementById("chips");
+let filter = "All";
+let shown = [];
+const cats = ["All", ...CATS.filter(c => ART.some(a => a.cat === c))];
+chips.innerHTML = ART.length ? cats.map(c => `<button type="button" aria-pressed="${c === filter}" data-c="${esc(c)}">${esc(c)}</button>`).join("") : "";
+chips.addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b) return;
+  filter = b.dataset.c;
+  chips.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x === b));
+  render();
+});
+function render() {
+  if (!ART.length) {
+    document.getElementById("pending").hidden = false;
+    const hs = [360, 260, 300, 240, 340, 280];
+    grid.innerHTML = hs.map(h => `<div class="empty" style="height:${h}px">Artwork</div>`).join("");
+    return;
+  }
+  shown = ART.filter(a => filter === "All" || a.cat === filter);
+  grid.innerHTML = shown.map((a, i) => `<button class="piece" type="button" data-i="${i}"><img src="${esc(a.src)}" alt="${esc(a.title)}" loading="lazy"><span>${esc(a.title)}</span><small>${esc(a.note || a.cat)}</small></button>`).join("");
+}
+render();
+
+/* lightbox */
+const lb = document.getElementById("lb");
+let cur = 0;
+function show(i) {
+  cur = (i + shown.length) % shown.length;
+  const a = shown[cur];
+  const im = document.getElementById("lbImg");
+  im.src = a.src; im.alt = a.title;
+  document.getElementById("lbT").textContent = a.title;
+  document.getElementById("lbC").textContent = a.note || a.cat;
+}
+grid.addEventListener("click", e => {
+  const p = e.target.closest(".piece"); if (!p) return;
+  show(+p.dataset.i);
+  if (lb.showModal) lb.showModal(); else lb.setAttribute("open", "");
+});
+document.getElementById("lbX").onclick = () => lb.close();
+document.getElementById("lbP").onclick = () => show(cur - 1);
+document.getElementById("lbN").onclick = () => show(cur + 1);
+lb.addEventListener("click", e => { if (e.target === lb || e.target.tagName === "FIGURE") lb.close(); });
+document.addEventListener("keydown", e => {
+  if (!lb.open) return;
+  if (e.key === "ArrowLeft") show(cur - 1);
+  if (e.key === "ArrowRight") show(cur + 1);
+});
+
+/* copy email */
+document.querySelectorAll("[data-copy]").forEach(b => b.addEventListener("click", async e => {
+  e.preventDefault(); e.stopPropagation();
+  try { await navigator.clipboard.writeText(b.dataset.copy); b.textContent = "Copied"; }
+  catch { b.textContent = "Select to copy"; }
+  setTimeout(() => b.textContent = "Copy", 2000);
+}));
+
+document.getElementById("yr").textContent = new Date().getFullYear();
+}
+</script>
+</body>
+</html>

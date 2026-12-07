@@ -4,88 +4,97 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Randy Jennings Illustration</title>
-<meta name="description" content="Randy Jennings, children's book illustrator and character designer. 40+ published books; freelance work for The Walt Disney Company and Nelvana. Open to remote roles.">
+<meta name="description" content="Randy Jennings, children's book illustrator and character designer with more than forty published picture books. Open to remote roles and freelance projects.">
 <link rel="artifact-thumbnail" href="art/share.jpg">
 <meta property="og:title" content="Randy Jennings, Illustrator and Character Designer">
-<meta property="og:description" content="40+ published children's books. Freelance work for The Walt Disney Company and Nelvana. Open to remote roles.">
+<meta property="og:description" content="More than forty published children's books, plus characters, mascots, technical illustration and logo design. Open to remote roles.">
 <meta property="og:image" content="https://tikidog.github.io/randy-jennings-portfolio/art/share.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-/* VOICE professional and quiet: a hiring manager should see the work and the credentials in ten seconds
-   IDEA a clean studio portfolio, where the art is the only colour on the page
-   PICTURE his own pieces: a hero mosaic of book covers and a painting, then his book photos and sheets
-   COLOUR white ground, near-black ink, grey rules; one red from his Crabby Lessons cover for small accents
-   TYPE Manrope throughout, heavy for titles, regular for text
-   LAYOUT laptop: name, title, proof and buttons left, art mosaic right; phone: name, art, proof, buttons */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#111317);--ink:light-dark(#121418,#eef0f4);--soft:light-dark(#5a606b,#a5abb6);--line:light-dark(#e5e7eb,#2a2d34);--paper:light-dark(#f5f6f8,#181a20);--acc:light-dark(#c8432b,#ff7a5c)}
+/* VOICE professional studio portfolio: quiet frame, loud art
+   IDEA art mounted on a dark, finely dotted studio wall; white cards are the mats
+   PICTURE Randy's own banner as the opening print, then single covers and his sheets
+   COLOUR slate wall #1b2433 with a faint dot grid; white mats; near-black ink; one red from his Crabby Lessons cover
+   TYPE Manrope throughout: 800 for titles, 400 to 600 for text
+   LAYOUT laptop: banner card left, role and credentials right on the dark wall; phone: banner, then text, then buttons */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#111419);--ink:light-dark(#121418,#eef0f4);--soft:light-dark(#5a606b,#a5abb6);--line:light-dark(#e4e6ea,#2a2e36);--paper:light-dark(#f4f5f7,#171b22);--acc:light-dark(#c8432b,#ff7a5c);--wall:#1b2433;--wallInk:#f3f5f9;--wallSoft:#aeb8c8}
 :root[data-theme=light]{color-scheme:light}
 :root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:76px}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip}
 img{max-width:100%;display:block}
 a{color:inherit}
-h1,h2,h3{margin:0;line-height:1.08;letter-spacing:-.02em;text-wrap:balance;font-weight:800}
-h2{font-size:clamp(30px,3.6vw,42px)}
-.band{padding-block:clamp(48px,6vw,96px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{margin:0;line-height:1.1;letter-spacing:-.02em;text-wrap:balance;font-weight:800}
+h2{font-size:clamp(30px,3.4vw,40px)}
+.band{padding-block:clamp(56px,7vw,104px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
 .wrap{max-width:1240px;margin-inline:auto}
 .sub{color:var(--soft);margin:10px 0 0;max-width:40em}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:8px;font-weight:700;font-size:16px;text-decoration:none;border:2px solid var(--ink);transition:background .15s,color .15s}
-.btn.pri{background:var(--ink);color:var(--bg)}
-.btn.pri:hover{background:transparent;color:var(--ink)}
-.btn.sec:hover{background:var(--ink);color:var(--bg)}
-a:focus-visible,button:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.wall{background-color:var(--wall);background-image:radial-gradient(rgba(255,255,255,.085) 1px,transparent 1.6px);background-size:20px 20px;color:var(--wallInk)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:8px;font-weight:700;font-size:16px;text-decoration:none;border:2px solid currentColor;transition:background .15s,color .15s,border-color .15s}
+.wall .btn.pri{background:#fff;color:var(--wall);border-color:#fff}
+.wall .btn.pri:hover{background:transparent;color:#fff}
+.wall .btn.sec{color:#fff;border-color:rgba(255,255,255,.45)}
+.wall .btn.sec:hover{border-color:#fff;background:rgba(255,255,255,.08)}
+a:focus-visible,button:focus-visible{outline:3px solid #ffb547;outline-offset:3px}
 
 /* nav */
-nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-nav .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 24px;padding:12px max(5vw,16px)}
-.mark{font-weight:800;font-size:19px;text-decoration:none;letter-spacing:-.01em}
-.links{display:flex;flex-wrap:wrap;align-items:center;gap:4px 26px;list-style:none;margin:0;padding:0}
-.links a{text-decoration:none;font-weight:600;font-size:15px;padding:8px 0;display:inline-block;color:var(--soft)}
-.links a:hover{color:var(--ink)}
-.links .hire{color:var(--bg);background:var(--ink);padding:9px 16px;border-radius:8px}
-.links .hire:hover{color:var(--bg);opacity:.85}
+nav{position:sticky;top:0;z-index:20;background:rgba(27,36,51,.94);backdrop-filter:blur(8px);color:#fff;border-bottom:1px solid rgba(255,255,255,.08)}
+nav .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 24px;padding:10px max(5vw,16px)}
+.mono{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;border:2px solid #fff;font-weight:800;font-size:14px;letter-spacing:.02em;text-decoration:none}
+.links{display:flex;flex-wrap:wrap;align-items:center;gap:4px 28px;list-style:none;margin:0;padding:0}
+.links a{text-decoration:none;font-weight:600;font-size:15px;padding:8px 0;display:inline-block;color:var(--wallSoft)}
+.links a:hover{color:#fff}
+.links .hire{color:var(--wall);background:#fff;padding:8px 16px;border-radius:8px}
+.links .hire:hover{color:var(--wall);opacity:.88}
 
 /* hero */
-.hero{padding-top:clamp(36px,5vw,72px)}
-.hg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:40px 64px;align-items:center}
-.hero h1{font-size:clamp(48px,6.4vw,84px)}
-.hero .role{font-size:clamp(20px,2vw,24px);font-weight:600;margin:14px 0 0;line-height:1.3}
-.hero .lede{margin:18px 0 0;color:var(--soft);max-width:30em}
-.proof{list-style:none;margin:30px 0 0;padding:22px 0 0;border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-.proof strong{display:block;font-size:clamp(24px,2.6vw,32px);font-weight:800;line-height:1.1;letter-spacing:-.02em}
-.proof span{display:block;font-size:14px;color:var(--soft);margin-top:6px;line-height:1.35}
-.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
-.mosaic{display:grid;grid-template-columns:minmax(0,1.87fr) minmax(0,1fr);grid-template-rows:minmax(0,1.05fr) minmax(0,1.36fr);gap:12px;aspect-ratio:1.19}
-.mosaic button:first-child{grid-row:span 2}
-.tile{position:relative;border:0;padding:0;margin:0;cursor:zoom-in;overflow:hidden;border-radius:10px;background:var(--paper)}
-.tile img{width:100%;height:100%;object-fit:cover;transition:transform .35s}
-.tile:hover img{transform:scale(1.03)}
-.tile .cap{position:absolute;left:10px;bottom:10px;background:rgba(17,19,24,.82);color:#fff;font-size:13px;font-weight:700;padding:5px 10px;border-radius:6px}
+.hero{padding-top:clamp(28px,4vw,56px)}
+.hg{display:grid;grid-template-columns:minmax(0,1.85fr) minmax(0,1fr);gap:36px 56px;align-items:center}
+.mat{background:#fff;padding:clamp(6px,.8vw,10px);border-radius:12px;box-shadow:0 30px 60px -24px rgba(0,0,0,.6)}
+.mat img{width:100%;height:auto;border-radius:4px}
+.hero h1{font-size:clamp(30px,3vw,40px)}
+.hero .lede{margin:16px 0 0;color:var(--wallSoft);font-size:18px}
+.proof{list-style:none;margin:26px 0 0;padding:0;display:grid;gap:0;border-top:1px solid rgba(255,255,255,.14)}
+.proof li{display:flex;align-items:baseline;gap:14px;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.14)}
+.proof strong{flex:none;min-width:4.4em;font-size:24px;font-weight:800;letter-spacing:-.02em}
+.proof span{color:var(--wallSoft);font-size:15px;line-height:1.35}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+
+/* featured */
+.feat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:36px;align-items:end}
+.card{border:0;padding:0;margin:0;background:none;text-align:left;color:inherit;font:inherit;cursor:zoom-in}
+.card .ph{border-radius:10px;overflow:hidden;background:var(--paper);box-shadow:0 1px 0 var(--line),0 18px 36px -24px rgba(0,0,0,.45)}
+.card img{width:100%;height:auto;transition:transform .35s}
+.card:hover img{transform:scale(1.04)}
+.card h3{font-size:19px;margin:14px 0 0;letter-spacing:-.01em}
+.card p{margin:2px 0 0;color:var(--soft);font-size:14px}
 
 /* books */
 .books{background:var(--paper)}
-.bk{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:40px 56px;align-items:start}
+.bk{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.9fr);gap:40px 56px;align-items:start}
 .titles{list-style:none;margin:24px 0 0;padding:0;border-top:1px solid var(--line)}
 .titles li{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-bottom:1px solid var(--line);font-weight:600}
-.titles em{font-style:normal}
 .award{flex:none;font-size:13px;font-weight:700;color:var(--acc)}
 .more{font-size:15px;color:var(--soft);margin-top:12px}
-.shots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
-.shots .tile{aspect-ratio:4/3}
+.shots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.tile{position:relative;border:0;padding:0;margin:0;cursor:zoom-in;overflow:hidden;border-radius:10px;background:var(--bg);aspect-ratio:4/3}
+.tile img{width:100%;height:100%;object-fit:cover;transition:transform .35s}
+.tile:hover img{transform:scale(1.03)}
+.tile .cap{position:absolute;left:10px;bottom:10px;background:rgba(17,19,24,.84);color:#fff;font-size:13px;font-weight:700;padding:5px 10px;border-radius:6px}
 
 /* portfolio */
-.head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:20px 32px;margin-bottom:30px}
+.head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:20px 32px;margin-bottom:32px}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
 .chips button{font:600 15px Manrope,sans-serif;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
 .chips button:hover{border-color:var(--ink)}
-.chips button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,380px),1fr));gap:36px 24px}
+.chips button[aria-pressed=true]{background:var(--wall);color:#fff;border-color:var(--wall)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,380px),1fr));gap:40px 28px}
 .piece{border:0;padding:0;margin:0;background:none;width:100%;text-align:left;color:inherit;font:inherit;cursor:zoom-in}
-.piece .frame{border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#fff}
+.piece .frame{border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#fff;padding:10px}
 .piece img{width:100%;height:auto;aspect-ratio:1650/1275;object-fit:contain;transition:transform .35s}
 .piece:hover img{transform:scale(1.02)}
 .piece h3{font-size:19px;margin:14px 0 0;letter-spacing:-.01em}
@@ -96,26 +105,26 @@ nav .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-b
 .ab{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:40px 72px;align-items:start}
 .bio p{margin:0 0 1em;max-width:38em}
 .bio p:first-of-type{font-size:clamp(19px,1.8vw,22px);line-height:1.5;font-weight:500}
-.facts{display:grid;gap:0;margin:0;border-top:1px solid var(--line)}
+.facts{display:grid;margin:0;border-top:1px solid var(--line)}
 .facts div{padding:14px 0;border-bottom:1px solid var(--line)}
 .facts dt{font-size:14px;color:var(--soft);font-weight:600}
 .facts dd{margin:2px 0 0;font-weight:700;font-size:18px;line-height:1.35}
 
 /* contact */
-.contact{background:var(--ink);color:var(--bg)}
 .ct{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px 64px;align-items:center}
-.ct h2{font-size:clamp(34px,4.6vw,56px)}
-.ct p{font-size:18px;margin:14px 0 0;max-width:30em;opacity:.8}
+.ct h2{font-size:clamp(34px,4.6vw,54px)}
+.ct p{font-size:18px;margin:14px 0 0;max-width:30em;color:var(--wallSoft)}
 .ways{display:grid;gap:12px}
-.way{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:68px;padding:12px 20px;border-radius:10px;text-decoration:none;color:inherit;border:1px solid color-mix(in srgb,var(--bg) 30%,transparent)}
-.way:hover{background:color-mix(in srgb,var(--bg) 8%,transparent)}
-.way small{display:block;font-size:14px;opacity:.7}
+.way{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:70px;padding:12px 20px;border-radius:10px;text-decoration:none;background:#fff;color:#121418}
+.way:hover{background:#eef1f6}
+.way small{display:block;font-size:14px;color:#5a606b}
 .way strong{font-size:18px;overflow-wrap:anywhere}
-.way button{font:700 14px Manrope,sans-serif;min-height:40px;padding:0 16px;border-radius:8px;border:0;background:var(--bg);color:var(--ink);cursor:pointer;flex:none}
-footer{padding:24px max(5vw,16px);font-size:14px;color:var(--soft);display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;max-width:1240px;margin:auto}
+.way button{font:700 14px Manrope,sans-serif;min-height:40px;padding:0 16px;border-radius:8px;border:0;background:var(--wall);color:#fff;cursor:pointer;flex:none}
+footer{background:var(--wall);color:var(--wallSoft);border-top:1px solid rgba(255,255,255,.1)}
+footer .wrap{padding:22px max(5vw,16px);font-size:14px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
 
 /* lightbox */
-dialog{border:0;padding:0;background:rgba(10,11,14,.95);color:#fff;width:100vw;height:100vh;max-width:none;max-height:none;margin:0}
+dialog{border:0;padding:0;background:rgba(10,12,16,.95);color:#fff;width:100vw;height:100vh;max-width:none;max-height:none;margin:0}
 dialog[open]{display:grid;grid-template-rows:minmax(0,1fr) auto}
 dialog figure{margin:0;display:grid;place-items:center;padding:60px 72px 8px;min-height:0}
 dialog img{max-height:calc(100vh - 150px);width:auto;object-fit:contain;border-radius:4px}
@@ -128,58 +137,66 @@ dialog figcaption small{opacity:.7;display:block;font-size:15px}
 .lb.p{left:12px;top:50%}
 .lb.n{right:12px;top:50%}
 
-@media(max-width:900px){.hg,.bk,.ab,.ct{grid-template-columns:minmax(0,1fr)}.hg{gap:0}.txt{display:contents}.hero h1{order:1}.role{order:2}.mosaic{order:3;margin-top:24px}.lede{order:4}.proof{order:5}.cta{order:6}}
-@media(max-width:600px){.links{gap:2px 16px}.links a{font-size:14px}.proof{grid-template-columns:minmax(0,1fr);gap:12px}.proof li{display:flex;align-items:baseline;gap:12px}.proof span{margin:0}.cta .btn{flex:1 1 100%}dialog figure{padding:60px 8px 8px}.lb.p,.lb.n{top:auto;bottom:16px}.shots{grid-template-columns:minmax(0,1fr)}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.tile img,.piece img{transition:none}}
+@media(max-width:1000px){.hg,.bk,.ab,.ct{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.links{gap:2px 16px}.links a{font-size:14px}.cta .btn{flex:1 1 100%}dialog figure{padding:60px 8px 8px}.lb.p,.lb.n{top:auto;bottom:16px}.shots{grid-template-columns:minmax(0,1fr)}.feat{grid-template-columns:minmax(0,1fr);gap:32px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.tile img,.piece img,.card img{transition:none}}
 </style>
 </head>
 <body>
 <nav aria-label="Main">
   <div class="wrap">
-    <a class="mark" href="#top">Randy Jennings</a>
+    <a class="mono" href="#top" aria-label="Back to Top">RJ</a>
     <ul class="links">
-      <li><a href="#work">Portfolio</a></li>
+      <li><a href="#featured">Featured</a></li>
       <li><a href="#books">Books</a></li>
+      <li><a href="#work">Portfolio</a></li>
       <li><a href="#about">About</a></li>
       <li><a class="hire" href="#contact">Contact</a></li>
     </ul>
   </div>
 </nav>
 
-<header class="band hero" id="top">
+<header class="band wall hero" id="top">
   <div class="wrap hg">
-    <div class="txt">
-      <h1>Randy Jennings</h1>
-      <p class="role">Children's Book Illustrator and Character Designer</p>
-      <p class="lede">Award-winning picture books, characters, mascots, technical illustration and logo design. Open to remote roles and freelance projects.</p>
+    <div class="mat"><img src="art/banner.jpg" alt="Randy Jennings: Illustration and Graphic Design. Logos, children's books, T-shirts and more." width="1479" height="820"></div>
+    <div>
+      <h1>Children's Book Illustrator and Character Designer</h1>
+      <p class="lede">Picture books, characters, mascots, technical illustration and logo design. Open to remote roles and freelance projects.</p>
       <ul class="proof">
         <li><strong>40+</strong><span>Published Children's Books</span></li>
-        <li><strong>Disney</strong><span>and Nelvana Freelance Work</span></li>
-        <li><strong>Remote</strong><span>Available Now</span></li>
+        <li><strong>Awards</strong><span>The Golden Cricket and AmeriTales, a Mom's Choice Award Recipient</span></li>
+        <li><strong>Remote</strong><span>Available for Full-Time and Freelance Work</span></li>
       </ul>
       <div class="cta">
         <a class="btn pri" href="#work">View Portfolio</a>
-        <a class="btn sec" href="#contact">Contact Randy</a>
+        <a class="btn sec" href="#contact">Get in Touch</a>
       </div>
     </div>
-    <div class="mosaic" id="mosaic"></div>
   </div>
 </header>
 
 <main>
+<section class="band" id="featured">
+  <div class="wrap">
+    <h2>Featured Work</h2>
+    <p class="sub">Picture-book covers and traditional painting. Select any piece to see it full size.</p>
+    <div class="feat" id="feat"></div>
+  </div>
+</section>
+
 <section class="band books" id="books">
   <div class="wrap bk">
     <div>
       <h2>Published Children's Books</h2>
       <p class="sub">More than forty picture books in print, from bedtime stories to American history.</p>
       <ul class="titles">
-        <li><em>The Golden Cricket</em><span class="award">Award Winner</span></li>
-        <li><em>AmeriTales: Abraham Lincoln and the Forest of Little Pigeon Creek</em><span class="award">Mom's Choice Award</span></li>
-        <li><em>Popsi, The Daughter of Mother Nature</em></li>
-        <li><em>What Are Parents?</em></li>
-        <li><em>Never Get Another Cold</em></li>
-        <li><em>Crabby Lessons</em></li>
-        <li><em>Grampa's Advice, With Love</em></li>
+        <li><span>The Golden Cricket</span><span class="award">Award Winner</span></li>
+        <li><span>AmeriTales: Abraham Lincoln and the Forest of Little Pigeon Creek</span><span class="award">Mom's Choice Award</span></li>
+        <li><span>Popsi, The Daughter of Mother Nature</span></li>
+        <li><span>What Are Parents?</span></li>
+        <li><span>Never Get Another Cold</span></li>
+        <li><span>Crabby Lessons</span></li>
+        <li><span>Grampa's Advice, With Love</span></li>
       </ul>
       <p class="more">Plus more than thirty other titles.</p>
     </div>
@@ -206,24 +223,23 @@ dialog figcaption small{opacity:.7;display:block;font-size:15px}
       <h2 style="margin-bottom:24px">About Randy</h2>
       <p>Randy Jennings is an illustrator and character designer whose work fills more than forty published children's books.</p>
       <p>His titles include the award-winning <em>The Golden Cricket</em>, <em>Popsi, The Daughter of Mother Nature</em>, <em>Never Get Another Cold</em> and <em>What Are Parents?</em> His recent book, <em>AmeriTales: Abraham Lincoln and the Forest of Little Pigeon Creek</em>, received a Mom's Choice Award.</p>
-      <p>Beyond publishing, Randy has done freelance work for The Walt Disney Company and character development for the award-winning animation studio Nelvana. His range also covers technical illustration, logo design and apparel graphics.</p>
+      <p>Beyond publishing, his range covers character development, mascots, technical illustration, logo design and apparel graphics.</p>
       <p>He holds a degree in Illustration from San José State University, where he studied under Alice Carter, the university's 1996–97 Outstanding Professor.</p>
     </div>
     <dl class="facts">
       <div><dt>Specialties</dt><dd>Picture Books, Character Design, Mascots</dd></div>
       <div><dt>Also</dt><dd>Technical Illustration, Logos, Apparel</dd></div>
-      <div><dt>Clients</dt><dd>The Walt Disney Company, Nelvana</dd></div>
       <div><dt>Education</dt><dd>BA Illustration, San José State University</dd></div>
       <div><dt>Availability</dt><dd>Remote Roles and Freelance</dd></div>
     </dl>
   </div>
 </section>
 
-<section class="band contact" id="contact">
+<section class="band wall" id="contact">
   <div class="wrap ct">
     <div>
       <h2>Let's Work Together</h2>
-      <p>Randy is open to remote illustration roles, picture-book commissions and character design projects.</p>
+      <p>Open to remote illustration roles, picture-book commissions and character design projects.</p>
     </div>
     <div class="ways">
       <a class="way" href="mailto:schwarrandy@gmail.com">
@@ -231,7 +247,7 @@ dialog figcaption small{opacity:.7;display:block;font-size:15px}
         <button type="button" data-copy="schwarrandy@gmail.com">Copy</button>
       </a>
       <a class="way" href="https://www.linkedin.com/in/randy-jennings-636a107/" target="_blank" rel="noopener">
-        <span><small>LinkedIn</small><strong>Randy Jennings</strong></span>
+        <span><small>LinkedIn</small><strong>View Profile</strong></span>
         <span aria-hidden="true">↗</span>
       </a>
     </div>
@@ -240,8 +256,10 @@ dialog figcaption small{opacity:.7;display:block;font-size:15px}
 </main>
 
 <footer>
-  <span>© <span id="yr"></span> Randy Jennings. All artwork © Randy Jennings.</span>
-  <a href="#top">Back to Top</a>
+  <div class="wrap">
+    <span>All artwork © <span id="yr"></span> Randy Jennings.</span>
+    <a href="#top">Back to Top</a>
+  </div>
 </footer>
 
 <dialog id="lb" aria-label="Artwork Viewer">
@@ -258,13 +276,13 @@ const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">"
 const F = n => ({full:"art/feature/" + n + ".jpg", thumb:"art/feature/" + n + ".jpg"});
 const S = n => ({full:"art/full/" + n + ".jpg", thumb:"art/thumb/" + n + ".jpg"});
 
-/* Hero: single pieces cut from his sheets */
-const HERO = [
+/* Featured: single pieces cut from his sheets */
+const FEAT = [
   {...F("popsi"), title:"Popsi, The Daughter of Mother Nature", note:"Book Cover"},
   {...F("crabby-lessons"), title:"Crabby Lessons", note:"Book Cover"},
-  {...F("hornbill"), title:"Hornbill", note:"Painting"}
+  {...F("hornbill"), title:"Hornbill", note:"Traditional Painting"}
 ];
-/* Books: covers and photos of his printed books */
+/* Books: a cover and photos of his printed books */
 const BOOKS = [
   {...F("what-are-parents"), title:"What Are Parents?", note:"Book Cover"},
   {...F("grampas-advice"), title:"Grampa's Advice, With Love", note:"Book Cover"},
@@ -289,9 +307,8 @@ const ART = [
   {...S("tattoos"), cat:"Logos and Apparel", title:"Tattoo and Line Art", note:"Celtic raven, koi, dragon and ornamental designs"}
 ];
 
-const tile = (a, set, i, cap) => `<button class="tile" type="button" data-set="${set}" data-i="${i}" aria-label="View ${esc(a.title)}"><img src="${esc(a.thumb)}" alt="${esc(a.title)}"${set === "hero" ? "" : ' loading="lazy"'}>${cap ? `<span class="cap">${esc(a.title)}</span>` : ""}</button>`;
-document.getElementById("mosaic").innerHTML = HERO.map((a, i) => tile(a, "hero", i, false)).join("");
-document.getElementById("shots").innerHTML = BOOKS.map((a, i) => tile(a, "books", i, true)).join("");
+document.getElementById("feat").innerHTML = FEAT.map((a, i) => `<button class="card" type="button" data-set="feat" data-i="${i}"><div class="ph"><img src="${esc(a.thumb)}" alt="${esc(a.title)}" loading="lazy"></div><h3>${esc(a.title)}</h3><p>${esc(a.note)}</p></button>`).join("");
+document.getElementById("shots").innerHTML = BOOKS.map((a, i) => `<button class="tile" type="button" data-set="books" data-i="${i}" aria-label="View ${esc(a.title)}"><img src="${esc(a.thumb)}" alt="${esc(a.title)}" loading="lazy"><span class="cap">${esc(a.title)}</span></button>`).join("");
 
 /* portfolio grid + filters */
 const grid = document.getElementById("grid");
@@ -312,6 +329,7 @@ render();
 
 /* lightbox */
 const lb = document.getElementById("lb");
+const SETS = {feat:FEAT, books:BOOKS};
 let list = [], cur = 0;
 function show(i) {
   cur = (i + list.length) % list.length;
@@ -322,7 +340,7 @@ function show(i) {
 }
 document.addEventListener("click", e => {
   const b = e.target.closest("[data-set]"); if (!b) return;
-  list = b.dataset.set === "hero" ? HERO : b.dataset.set === "books" ? BOOKS : shown;
+  list = SETS[b.dataset.set] || shown;
   show(+b.dataset.i);
   if (lb.showModal) lb.showModal(); else lb.setAttribute("open", "");
 });
